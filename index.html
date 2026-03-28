@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catálogo de Motos</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#111;
+    color:white;
+}
+
+header{
+    background:black;
+    text-align:center;
+    padding:20px;
+}
+
+header h1{
+    color:#e74c3c;
+}
+
+nav{
+    background:#222;
+    text-align:center;
+    padding:10px;
+}
+
+nav a{
+    color:white;
+    margin:15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#e74c3c;
+}
+
+section{
+    padding:40px;
+}
+
+.productos{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    justify-content:center;
+}
+
+.producto{
+    background:#1c1c1c;
+    padding:15px;
+    border-radius:10px;
+    width:220px;
+    text-align:center;
+    transition:0.3s;
+}
+
+.producto:hover{
+    transform:scale(1.05);
+}
+
+.producto img{
+    width:100%;
+    border-radius:10px;
+}
+
+.precio{
+    color:#2ecc71;
+    font-weight:bold;
+}
+
+button{
+    background:#e74c3c;
+    color:white;
+    border:none;
+    padding:10px;
+    margin-top:10px;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+button:hover{
+    background:#c0392b;
+}
+
+footer{
+    background:black;
+    text-align:center;
+    padding:20px;
+}
+
+input, textarea{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+}
+
+form{
+    max-width:400px;
+    margin:auto;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Catálogo de Motos</h1>
+<p>Velocidad, estilo y potencia</p>
+</header>
+
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#catalogo">Motos</a>
+<a href="#acerca">Acerca</a>
+<a href="#contacto">Contacto</a>
+<a href="#redes">Redes</a>
+</nav>
+
+<section id="inicio">
+<h2>Bienvenido</h2>
+<p>Descubre las mejores motos del mercado con el mejor rendimiento y diseño.</p>
+</section>
+
+<section id="catalogo">
+<h2>Nuestras Motos</h2>
+
+<div class="productos">
+
+<div class="producto">
+<img src="https://picsum.photos/300?bike1">
+<h3>Yamaha R1</h3>
+<p class="precio">$450,000 MXN</p>
+<button>Comprar</button>
+</div>
+
+<div class="producto">
+<img src="https://picsum.photos/300?bike2">
+<h3>Kawasaki Ninja ZX-6R</h3>
+<p class="precio">$320,000 MXN</p>
+<button>Comprar</button>
+</div>
+
+<div class="producto">
+<img src="https://picsum.photos/300?bike3">
+<h3>Honda CBR600RR</h3>
+<p class="precio">$310,000 MXN</p>
+<button>Comprar</button>
+</div>
+
+<div class="producto">
+<img src="https://picsum.photos/300?bike4">
+<h3>Ducati Panigale V4</h3>
+<p class="precio">$750,000 MXN</p>
+<button>Comprar</button>
+</div>
+
+<div class="producto">
+<img src="https://picsum.photos/300?bike5">
+<h3>BMW S1000RR</h3>
+<p class="precio">$680,000 MXN</p>
+<button>Comprar</button>
+</div>
+
+<div class="producto">
+<img src="https://picsum.photos/300?bike6">
+<h3>Suzuki GSX-R750</h3>
+<p class="precio">$290,000 MXN</p>
+<button>Comprar</button>
+</div>
+
+</div>
+
+</section>
+
+<section id="acerca">
+<h2>Acerca de Nosotros</h2>
+<p>Somos una tienda especializada en motocicletas deportivas y de alto rendimiento. Ofrecemos calidad, seguridad y garantía en cada compra.</p>
+</section>
+
+<section id="contacto">
+<h2>Contacto</h2>
+
+<form>
+<input type="text" placeholder="Nombre">
+<input type="email" placeholder="Correo">
+<textarea placeholder="Mensaje"></textarea>
+<button type="submit">Enviar</button>
+</form>
+
+</section>
+
+<section id="redes">
+<h2>Redes Sociales</h2>
+<p>
+<a href="#" style="color:white;">Facebook</a><br>
+<a href="#" style="color:white;">Instagram</a><br>
+<a href="#" style="color:white;">WhatsApp</a>
+</p>
+</section>
+
+<footer>
+<p>© 2026 Catálogo de Motos</p>
+</footer>
+
+</body>
+</html>
